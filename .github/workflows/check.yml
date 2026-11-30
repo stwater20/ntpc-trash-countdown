@@ -1,0 +1,17 @@
+name: Quality checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - run: node --check assets/app.js
+      - run: python3 scripts/build-pages.py && test -z "$(git status --porcelain)"
+      - run: node tests/smoke.cjs
