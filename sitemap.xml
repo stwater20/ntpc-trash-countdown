@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://ntpc-trash-countdown.sectools.tw/</loc><lastmod>2026-11-02</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://ntpc-trash-countdown.sectools.tw/%E4%BB%8A%E5%A4%A9%E6%9C%89%E5%9E%83%E5%9C%BE%E8%BB%8A%E5%97%8E/</loc><lastmod>2026-11-02</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://ntpc-trash-countdown.sectools.tw/%E6%9D%BF%E6%A9%8B%E5%8D%80/</loc><lastmod>2026-11-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://ntpc-trash-countdown.sectools.tw/%E6%9D%BF%E6%A9%8B%E5%8D%80/%E4%B9%9D%E5%A6%82%E9%87%8C/</loc><lastmod>2026-11-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://ntpc-trash-countdown.sectools.tw/%E6%9D%BF%E6%A9%8B%E5%8D%80/%E5%A4%A7%E5%AE%89%E9%87%8C/</loc><lastmod>2026-11-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -1046,4 +1047,7 @@
   <url><loc>https://ntpc-trash-countdown.sectools.tw/%E5%B9%B3%E6%BA%AA%E5%8D%80/%E5%B6%BA%E8%85%B3%E9%87%8C/</loc><lastmod>2026-11-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://ntpc-trash-countdown.sectools.tw/%E5%B9%B3%E6%BA%AA%E5%8D%80/%E8%96%AF%E6%A6%94%E9%87%8C/</loc><lastmod>2026-11-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://ntpc-trash-countdown.sectools.tw/privacy.html</loc><lastmod>2026-11-02</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://ntpc-trash-countdown.sectools.tw/en/</loc><lastmod>2026-11-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ntpc-trash-countdown.sectools.tw/vi/</loc><lastmod>2026-11-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ntpc-trash-countdown.sectools.tw/id/</loc><lastmod>2026-11-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
