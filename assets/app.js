@@ -411,12 +411,16 @@ function geoLocate() {
         seen.add(key); top.push([d, data.byAddr.get(s[0]), data.name]);
         if (top.length === 20) break;
       }
-      await loadCity(top[0][2], {}, false);
-      $("village").value = ""; $("q").value = "";
+      // 自動帶入最近清運點的行政區與里別（清單仍顯示最近 20 個地點）
+      await loadCity(top[0][2], { village: top[0][1][0][1] }, false);
+      $("q").value = "";
       listShown = top.map(([, g, c]) => [g, c]);
       setStatus(t("離你最近的 {n} 個清運點（直線距離）", { n: top.length }));
       $("stops").innerHTML = top.map(([d, g, c], i) => stopRow(g, c, i, d)).join("");
       markSel();
+      // 手機上自動往下捲到行政區、里別與結果清單
+      $("stops").scrollTop = 0;
+      if (matchMedia("(max-width: 860px)").matches) document.querySelector(".finder .or").scrollIntoView({ behavior: "smooth", block: "start" });
     } catch { toast(t("資料載入失敗，請檢查網路後再試。")); }
     finally { btn.disabled = false; btn.innerHTML = label; }
   }, err => {

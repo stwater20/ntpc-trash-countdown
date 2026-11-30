@@ -77,6 +77,8 @@ async function newPage(browser, opts = {}) {
   await page.click('#geoBtn');
   await page.locator('#status', { hasText: '離你最近' }).waitFor();
   assert.equal(await page.locator('button.stop-item').count(), 20);
+  assert.equal(await page.locator('#city').inputValue(), '板橋區', 'district is filled in from the nearest stop');
+  assert.notEqual(await page.locator('#village').inputValue(), '', 'village is filled in from the nearest stop');
 
   // 離線提示
   await page.context().setOffline(true);
