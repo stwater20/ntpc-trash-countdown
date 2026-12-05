@@ -215,6 +215,7 @@ def footer(cities):
           <li><a href="{SECTOOLS}" target="_blank" rel="noopener">Sectools.tw 首頁</a></li>
           <li><a href="{SECTOOLS_TOOLS}" target="_blank" rel="noopener">Sectools.tw 更多免費工具</a></li>
           <li><a href="{utm('https://tpe-trash-countdown.sectools.tw/')}" target="_blank" rel="noopener">台北倒垃圾</a></li>
+          <li><a href="{utm('https://gacha-sho.sectools.tw/')}" target="_blank" rel="noopener">休息一下：資安扭蛋機 ✈</a></li>
           <li><a href="{OFFICIAL}" target="_blank" rel="noopener">新北市環保局清運查詢</a></li>
           <li><a href="/privacy.html">隱私權政策</a></li>
           <li><a href="{GITHUB}" target="_blank" rel="noopener">GitHub 原始碼</a></li>
