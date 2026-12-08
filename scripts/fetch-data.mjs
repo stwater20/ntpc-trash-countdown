@@ -23,7 +23,8 @@ for (const s of all) {
     s.name, s.village, s.time,
     +(+s.longitude).toFixed(6), +(+s.latitude).toFixed(6),
     flags(s, "garbage"), flags(s, "recycling"), flags(s, "foodscraps"),
-    s.linename
+    s.linename,
+    s.lineid || ""   // 9 路線代碼：對應「垃圾清運車輛所在位置」即時資料的 lineid
     ]);
 }
 
