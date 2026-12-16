@@ -28,6 +28,7 @@
  "strings": {
   "en": {
    "新北倒垃圾": "New Taipei Trash Truck",
+   "請我喝杯咖啡": "Buy me a coffee",
    "sectools.tw 生活小工具": "sectools.tw everyday tools",
    "目前離線：顯示上次載入的資料，倒數仍依表定時間計算。": "You're offline: showing the last loaded data. Countdowns still follow the schedule.",
    "我的清運點": "MY STOPS",
@@ -244,6 +245,7 @@
   },
   "vi": {
    "新北倒垃圾": "Xe rác Tân Đài Bắc",
+   "請我喝杯咖啡": "Mời tôi một ly cà phê",
    "sectools.tw 生活小工具": "Công cụ tiện ích sectools.tw",
    "目前離線：顯示上次載入的資料，倒數仍依表定時間計算。": "Bạn đang ngoại tuyến: đang hiển thị dữ liệu đã tải lần trước. Đếm ngược vẫn theo lịch.",
    "我的清運點": "ĐIỂM CỦA TÔI",
@@ -460,6 +462,7 @@
   },
   "id": {
    "新北倒垃圾": "Truk Sampah New Taipei",
+   "請我喝杯咖啡": "Traktir saya kopi",
    "sectools.tw 生活小工具": "Alat harian sectools.tw",
    "目前離線：顯示上次載入的資料，倒數仍依表定時間計算。": "Anda sedang offline: menampilkan data terakhir. Hitung mundur tetap mengikuti jadwal.",
    "我的清運點": "TITIK SAYA",

@@ -151,6 +151,22 @@ footer { border-top:1px solid var(--line); padding-top:22px; color:var(--muted);
 @media(max-width:760px) { body { padding:0 18px 28px; }.topbar { padding:17px 0; }.top-meta { display:none; }.langs { margin-left:auto; }header { padding:32px 0 26px; }.has-favs header { display:none; }header { flex-direction:column; align-items:stretch; gap:14px; }.hero-art { flex:none; display:flex; align-items:center; gap:6px; text-align:left; }.hero-art .bubble { flex:1; font-size:13px; }.bubble::after { left:auto; right:-7px; top:50%; bottom:auto; margin-top:-6px; border-bottom:0; border-top:1px solid var(--line); }.hero-art .truck-art { flex:0 0 140px; width:140px; margin:0; }.rest-tag { display:none; }.empty-art { width:110px; }.btns .btn.map,.btns .btn.fav { flex:1 1 calc(50% - 4px); }.skyline { margin-top:28px; }header p { font-size:13px; }.workspace { grid-template-columns:1fr; gap:0; }#detail { position:static; }.empty-detail { min-height:220px; }.panel,.result { padding:20px; border-radius:18px; }.notice { font-size:12px; }.share-site { flex-direction:column; align-items:flex-start; }.big { font-size:34px; }.fav-list,.faq-list { grid-template-columns:1fr; }.favs { margin:20px 0 20px; }.brand { font-size:15px; }.brand small { display:none; } }
 @media(prefers-reduced-motion:reduce) { * { scroll-behavior:auto!important; transition:none!important; } .truck-art *,.skyline *,.live .dot { animation:none!important; } .truck-art .note { opacity:1; } }
 </style>
+<style>
+/* Buy Me a Coffee */
+.st-support { display: flex; justify-content: center; align-items: center; box-sizing: border-box; width: 100%; padding: 16px 12px; }
+a.st-coffee {
+  display: inline-flex; align-items: center; justify-content: center;
+  box-sizing: border-box; max-width: 100%; width: fit-content; min-height: 44px;
+  padding: 10px 18px; gap: 8px; border: 0; border-radius: 24px;
+  background: #ffdd00; color: #202419; text-decoration: none; text-transform: none;
+  font: 700 15px/1.4 system-ui, sans-serif; letter-spacing: normal; white-space: nowrap;
+}
+a.st-coffee svg { flex: none; width: 20px; height: 20px; fill: none; stroke: currentColor; }
+a.st-coffee span { font: inherit; color: inherit; letter-spacing: inherit; }
+a.st-coffee:hover { background: #ffcf00; color: #202419; text-decoration: underline; text-underline-offset: 3px; }
+a.st-coffee:focus-visible { outline: 3px solid #356c76; outline-offset: 4px; }
+@media print { .st-support, a.st-coffee { display: none; } }
+</style>
 </head>
 <body>
 <main class="wrap">
@@ -246,6 +262,7 @@ footer { border-top:1px solid var(--line); padding-top:22px; color:var(--muted);
     </div>
   </div>
 
+  <div class="st-support"><a class="st-coffee" href="https://buymeacoffee.com/stwater20" target="_blank" rel="noopener noreferrer" title="Buy Me a Coffee"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 10h2a3 3 0 0 1 0 6h-2M6 5V3m4 2V2m4 3V3"/></svg><span data-i18n>請我喝杯咖啡</span></a></div>
   <p class="aside-link" data-i18n>倒完垃圾休息一下？<a href="https://gacha-sho.sectools.tw/?utm_source=ntpc-trash&amp;utm_medium=referral&amp;utm_campaign=crosslink" target="_blank" rel="noopener">轉一顆資安扭蛋 ✈</a></p>
   <div class="skyline" aria-hidden="true"><svg viewBox="0 0 1200 80" preserveAspectRatio="xMidYMax slice" focusable="false">
     <path fill="#e6efec" d="M0 80V60C60 52 110 30 170 24c40-4 70 8 100 22 30 14 60 18 100 14 30-3 50 4 70 20zM640 80c40-18 90-34 150-36 70-2 120 14 170 36z"/>
