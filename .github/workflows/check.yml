@@ -11,7 +11,15 @@ jobs:
         with:
           node-version: 22
       - run: node --check scripts/fetch-data.mjs && node --check assets/page.js && node --check worker/live.js && node --check sw.js
-      - run: python3 scripts/build-pages.py && test -z "$(git status --porcelain)"
+      - name: Check generated pages before installing browser dependencies
+        run: |
+          python3 scripts/build-pages.py
+          changes=$(git -c core.quotePath=false status --porcelain --untracked-files=all)
+          if [[ -n "$changes" ]]; then
+            echo "::error::Generated files are out of date. Run python3 scripts/build-pages.py and commit the generated changes."
+            printf '%s\n' "$changes"
+            exit 1
+          fi
       - name: Set up Playwright with the runner's Chrome
         run: |
           chrome_path=$(command -v google-chrome)
